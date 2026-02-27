@@ -1,0 +1,16 @@
+# Credentials and tokens
+credentials.json
+token.json
+
+# Output files
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE
+.vscode/
+.idea/
